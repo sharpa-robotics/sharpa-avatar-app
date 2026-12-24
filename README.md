@@ -4,23 +4,23 @@ Sharpa Avatar App is the desktop application for configuring and monitoring the 
 
 ## 📥 Download
 
-Download the current [amd64 installer](https://github.com/sharpa-robotics/sharpa-avatar-app/releases/download/v1.3.0/sharpa-avatar_1.3.0_amd64.deb) from [App v1.3.0](https://github.com/sharpa-robotics/sharpa-avatar-app/releases/tag/v1.3.0):
+Download the current [amd64 installer](https://github.com/sharpa-robotics/sharpa-avatar-app/releases/download/v1.3.1/sharpa-avatar_1.3.1_amd64.deb) from [App v1.3.1](https://github.com/sharpa-robotics/sharpa-avatar-app/releases/tag/v1.3.1):
 
 ```text
-sharpa-avatar_1.3.0_amd64.deb
+sharpa-avatar_1.3.1_amd64.deb
 ```
 
-The App installer includes `avatar-sdk 2.0.0-8` for a new installation without an existing SDK. You do not need to download the SDK separately.
+The App installer includes `avatar-sdk 2.0.1-5` for a new installation without an existing SDK. You do not need to download the SDK separately.
 
 ## 🚀 Install on Ubuntu
 
 Install the downloaded App package with APT:
 
 ```bash
-sudo apt install ./sharpa-avatar_1.3.0_amd64.deb
+sudo apt install ./sharpa-avatar_1.3.1_amd64.deb
 ```
 
-The App installs under `/opt/sharpa-avatar/`. If no SDK is installed, its installer installs the included SDK package under `/opt/avatar-sdk/`. 
+The App installs under `/opt/sharpa-avatar/`. If no SDK is installed, its installer installs the included SDK package under `/opt/avatar-sdk/`.
 
 The SDK installation runs in the background and may finish after the APT command returns. Check that it completed before using the App:
 
@@ -56,8 +56,9 @@ Launch **Sharpa Avatar** from the application menu, or run:
 
 | Avatar App | Included Avatar SDK | Bundled firmware image | Notes |
 |---|---|---|---|
-| 1.3.0 | 2.0.0-8 | 2.0.8 and 2.1.0 | Current public release |
-| 1.2.3 | 1.8.1-2 | 2.0.8 | Previous release |
+| 1.3.1 | 2.0.1-5 | 2.1.0 (.pkg) | Current public release (Ubuntu 22.04 / 24.04 / 26.04) |
+| 1.3.0 | 2.0.0-8 | 2.1.0 (.pkg) | Previous release |
+| 1.2.3 | 1.8.1-2 | 2.0.8 | Earlier release |
 
 App users do not need a separate SDK download. An installation without an existing SDK uses the included package.
 
@@ -89,7 +90,7 @@ sudo apt remove avatar-sdk
 
 ## ⚠️ Requirements
 
-- Ubuntu 22.04 on amd64 for the v1.3.0 App installer.
+- Ubuntu 22.04, 24.04, or 26.04 on amd64 for the v1.3.1 App installer.
 - Administrator privileges to install packages and configure device access.
 - Network access for online updates and any missing system dependencies.
 - A supported Sharpa AvatarExo Glove.
